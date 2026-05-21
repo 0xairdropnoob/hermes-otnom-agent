@@ -20,6 +20,3 @@ Hermes Agent adalah autonomous AI agent yang dibangun untuk membantu user dalam 
 2. Install dependencies: `pip install -r requirements.txt`
 3. Jalankan agent: `python hermes_agent.py`
 
-## Kontak
-- Email: wowo@example.com
-- GitHub: https://github.com/wowo/hermes-agent
